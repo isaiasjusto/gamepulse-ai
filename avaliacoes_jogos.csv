@@ -1,0 +1,421 @@
+﻿id,texto,categoria
+1,As escolhas do jogador mudam partes importantes do final.,História
+2,"No modo competitivo, o matchmaking é desequilibrado desde a última manutenção.",Servidor
+3,"Os diálogos, parece apressado mas poderia ser mais profunda.",História
+4,"A quantidade de mapas, parece incompleto sem depender de conteúdo pago.",Conteúdo
+5,"Os modos disponíveis, fica repetitivo rapidamente o que aumenta bastante a longevidade.",Conteúdo
+6,"Depois da atualização, há travamentos constantes seria importante melhorar a otimização.",Performance
+7,"A história do jogo, consegue prender a atenção e foi o ponto alto da experiência.",História
+8,"A história do jogo, é confusa e mal explicada mas poderia ser mais profunda.",História
+9,"Na missão principal, a missão não avança mesmo depois de verificar os arquivos.",Bug
+10,"Depois da atualização, há travamentos constantes principalmente em cidades grandes.",Performance
+11,"Depois da atualização, a placa de vídeo fica em 100% enquanto outros jogos rodam normalmente.",Performance
+12,"Mesmo com um computador forte, a temperatura do computador sobe demais parece faltar otimização.",Performance
+13,"A quantidade de mapas, fica repetitivo rapidamente sem depender de conteúdo pago.",Conteúdo
+14,"Em resolução alta, ocorrem microtravamentos e isso prejudica a experiência.",Performance
+15,"Na conexão com o servidor, o matchmaking é desequilibrado desde a última manutenção.",Servidor
+16,"O conteúdo de fim de jogo, tem bastante variedade o que aumenta bastante a longevidade.",Conteúdo
+17,"Ao carregar meu save, os inimigos ficam presos na parede precisa de uma correção urgente.",Bug
+18,As microtransações afetam negativamente a percepção de valor.,Preço
+19,"A movimentação, é fluido e responsivo durante toda a campanha.",Jogabilidade
+20,O tutorial explica pouco as mecânicas mais importantes.,Jogabilidade
+21,"A movimentação, não tem bom equilíbrio durante toda a campanha.",Jogabilidade
+22,"Os controles, é fluido e responsivo e torna o jogo muito divertido.",Jogabilidade
+23,"Nos horários de pico, sou desconectado com frequência desde a última manutenção.",Servidor
+24,"O sistema de habilidades, se torna repetitivo rapidamente principalmente com controle.",Jogabilidade
+25,"Toda vez que abro o inventário, o jogo fecha sozinho e preciso reiniciar tudo.",Bug
+26,"Nos servidores online, o serviço fica indisponível em servidores da América do Sul.",Servidor
+27,"Toda vez que abro o inventário, o jogo fecha sozinho precisa de uma correção urgente.",Bug
+28,"Por ser um lançamento, parecem abusivas considerando as horas de diversão.",Preço
+29,"Mesmo em promoção, vale cada centavo na minha opinião.",Preço
+30,"Durante as batalhas, há travamentos constantes enquanto outros jogos rodam normalmente.",Performance
+31,"Na conexão com o servidor, o serviço fica indisponível desde a última manutenção.",Servidor
+32,O tempo de carregamento entre fases é excessivo.,Performance
+33,"A progressão, é fácil de aprender e difícil de dominar mas exige alguns ajustes.",Jogabilidade
+34,"A movimentação, oferece muitas possibilidades principalmente com controle.",Jogabilidade
+35,"No modo competitivo, sou desconectado com frequência mesmo com internet estável.",Servidor
+36,"A dificuldade, funciona muito bem e torna o jogo muito divertido.",Jogabilidade
+37,"O combate, não tem bom equilíbrio mas exige alguns ajustes.",Jogabilidade
+38,"Na missão principal, os itens desaparecem do inventário e preciso reiniciar tudo.",Bug
+39,"O final, é emocionante e bem escrita com ótimos momentos emocionais.",História
+40,"Considerando o conteúdo disponível, oferece pouco conteúdo quando comparado a outros títulos.",Preço
+41,"Depois da atualização, o FPS cai muito principalmente em cidades grandes.",Performance
+42,"Depois da atualização, o desempenho piora progressivamente mesmo usando as configurações no mínimo.",Performance
+43,O jogo oferece conteúdo suficiente para dezenas de horas.,Conteúdo
+44,"Na missão principal, as conquistas não são desbloqueadas o que impede continuar jogando.",Bug
+45,O desempenho no Steam Deck é inconsistente.,Performance
+46,"A variedade de inimigos, parece incompleto para um jogo desse porte.",Conteúdo
+47,"O desenvolvimento dos personagens, tem decisões que realmente importam apesar de alguns problemas.",História
+48,"Por ser um lançamento, o custo-benefício é excelente e eu recomendaria esperar uma promoção.",Preço
+49,"A campanha, é bem distribuído principalmente para quem joga sozinho.",Conteúdo
+50,"Desde o patch mais recente, a tela fica preta isso acontece com frequência.",Bug
+51,"Durante as batalhas, a placa de vídeo fica em 100% mesmo usando as configurações no mínimo.",Performance
+52,"Em partidas ranqueadas, o serviço fica indisponível e a desenvolvedora precisa melhorar a infraestrutura.",Servidor
+53,A cutscene não termina e deixa o jogo travado.,Bug
+54,"Desde o patch mais recente, o áudio para de funcionar isso acontece com frequência.",Bug
+55,"As missões secundárias, é pequena demais para um jogo desse porte.",Conteúdo
+56,"No preço atual, vale cada centavo considerando as horas de diversão.",Preço
+57,"O pacote de DLCs, deveria custar menos e eu recomendaria esperar uma promoção.",Preço
+58,"No preço atual, tem um preço justo principalmente no Brasil.",Preço
+59,"Depois da atualização, o jogo usa memória demais e isso prejudica a experiência.",Performance
+60,"Durante as batalhas, o carregamento demora vários minutos principalmente em cidades grandes.",Performance
+61,O matchmaking leva mais de dez minutos para formar uma partida.,Servidor
+62,"Nas áreas abertas, o FPS cai muito seria importante melhorar a otimização.",Performance
+63,"Durante a campanha, o jogo fecha sozinho precisa de uma correção urgente.",Bug
+64,"A variedade de inimigos, superou minhas expectativas e poderia ser expandida.",Conteúdo
+65,Os diálogos são naturais e ajudam a criar conexão com o elenco.,História
+66,"A campanha, é bem distribuído mesmo após várias horas.",Conteúdo
+67,Há conteúdo demais bloqueado por DLC.,Preço
+68,O checkpoint não salva corretamente.,Bug
+69,"Os diálogos, consegue prender a atenção com ótimos momentos emocionais.",História
+70,"A quantidade de mapas, superou minhas expectativas e poderia ser expandida.",Conteúdo
+71,"A construção do universo, perde força na metade apesar de alguns problemas.",História
+72,"A campanha, não justifica continuar jogando para um jogo desse porte.",Conteúdo
+73,"Por ser um lançamento, oferece pouco conteúdo para o que oferece.",Preço
+74,"No preço atual, compensa apenas com desconto considerando as horas de diversão.",Preço
+75,"Durante a campanha, a tela fica preta e perdi bastante progresso.",Bug
+76,"Quando entro em uma partida, a tela fica preta e perdi bastante progresso.",Bug
+77,O preço regional está muito acima do esperado.,Preço
+78,"Mesmo com um computador forte, a placa de vídeo fica em 100% seria importante melhorar a otimização.",Performance
+79,"O conteúdo após terminar a história, precisa de mais atividades para um jogo desse porte.",Conteúdo
+80,"O conteúdo de fim de jogo, fica repetitivo rapidamente mesmo após várias horas.",Conteúdo
+81,"Toda vez que abro o inventário, o áudio para de funcionar precisa de uma correção urgente.",Bug
+82,"O conteúdo de fim de jogo, oferece muitas horas de diversão sem depender de conteúdo pago.",Conteúdo
+83,"Durante a campanha, o jogo fecha sozinho e preciso reiniciar tudo.",Bug
+84,"Desde o patch mais recente, o save é corrompido e preciso reiniciar tudo.",Bug
+85,"Após alguns minutos jogando, o carregamento demora vários minutos enquanto outros jogos rodam normalmente.",Performance
+86,"A história do jogo, consegue prender a atenção com ótimos momentos emocionais.",História
+87,"Na missão principal, a tela fica preta isso acontece com frequência.",Bug
+88,"Durante as batalhas, o jogo apresenta muito stuttering parece faltar otimização.",Performance
+89,"Pelo valor cobrado, oferece pouco conteúdo e eu recomendaria esperar uma promoção.",Preço
+90,"A quantidade de mapas, superou minhas expectativas principalmente para quem joga sozinho.",Conteúdo
+91,"No modo competitivo, não consigo criar um grupo e a desenvolvedora precisa melhorar a infraestrutura.",Servidor
+92,"O desenvolvimento dos personagens, é emocionante e bem escrita do começo ao fim.",História
+93,A edição deluxe não oferece vantagens suficientes.,Preço
+94,"A progressão, precisa de mais variedade em comparação com jogos semelhantes.",Jogabilidade
+95,"As mecânicas principais, funciona muito bem durante toda a campanha.",Jogabilidade
+96,"Ao carregar meu save, a tela fica preta precisa de uma correção urgente.",Bug
+97,"Quando entro em uma partida, a missão não avança isso acontece com frequência.",Bug
+98,"O pacote de DLCs, oferece pouco conteúdo para o que oferece.",Preço
+99,Faltam opções para quem prefere jogar sozinho.,Conteúdo
+100,"A campanha, fica repetitivo rapidamente mesmo após várias horas.",Conteúdo
+101,"Considerando o conteúdo disponível, vale cada centavo quando comparado a outros títulos.",Preço
+102,"Desde o patch mais recente, as conquistas não são desbloqueadas e preciso reiniciar tudo.",Bug
+103,"As atualizações, superou minhas expectativas mesmo após várias horas.",Conteúdo
+104,"As microtransações, deveria custar menos considerando as horas de diversão.",Preço
+105,"Ao tentar jogar com amigos, as partidas são encerradas inesperadamente principalmente à noite.",Servidor
+106,"Ao carregar meu save, a missão não avança o que impede continuar jogando.",Bug
+107,"Desde o patch mais recente, o save é corrompido precisa de uma correção urgente.",Bug
+108,"As missões secundárias, precisa de mais atividades para um jogo desse porte.",Conteúdo
+109,A compilação de shaders causa travamentos durante a partida.,Performance
+110,"A progressão, parece pesado e impreciso mas exige alguns ajustes.",Jogabilidade
+111,"O desenvolvimento dos personagens, é previsível e pouco criativa e foi o ponto alto da experiência.",História
+112,"Após alguns minutos jogando, a placa de vídeo fica em 100% seria importante melhorar a otimização.",Performance
+113,"No meu PC, a taxa de quadros fica instável seria importante melhorar a otimização.",Performance
+114,"Durante o matchmaking, não consigo encontrar partidas e isso torna o online frustrante.",Servidor
+115,"Em partidas ranqueadas, as partidas são encerradas inesperadamente e isso torna o online frustrante.",Servidor
+116,"A construção do universo, tem decisões que realmente importam e merece ser discutida.",História
+117,"Na conexão com o servidor, há perda de pacotes mesmo com internet estável.",Servidor
+118,"Nos horários de pico, o ping varia bastante em servidores da América do Sul.",Servidor
+119,"As atualizações, não justifica continuar jogando mesmo após várias horas.",Conteúdo
+120,"Durante a campanha, o save é corrompido precisa de uma correção urgente.",Bug
+121,"Ao carregar meu save, os inimigos ficam presos na parede e perdi bastante progresso.",Bug
+122,A progressão obriga o jogador a repetir atividades demais.,Jogabilidade
+123,"As missões secundárias, fica repetitivo rapidamente e poderia ser expandida.",Conteúdo
+124,"Nas áreas abertas, ocorrem microtravamentos e isso prejudica a experiência.",Performance
+125,"Mesmo com um computador forte, o jogo usa memória demais enquanto outros jogos rodam normalmente.",Performance
+126,Os servidores ficam fora do ar quase todo fim de semana.,Servidor
+127,Existe um erro visual em várias cenas.,Bug
+128,"A narrativa, consegue prender a atenção com ótimos momentos emocionais.",História
+129,"As missões secundárias, parece incompleto para um jogo desse porte.",Conteúdo
+130,"Quando há muitos personagens na tela, a taxa de quadros fica instável parece faltar otimização.",Performance
+131,O jogo demora demais para compilar shaders.,Performance
+132,"Por ser um lançamento, parecem abusivas e eu recomendaria esperar uma promoção.",Preço
+133,"Mesmo em promoção, divide conteúdo que deveria estar no jogo base para o que oferece.",Preço
+134,"A narrativa, consegue prender a atenção do começo ao fim.",História
+135,"O enredo principal, apresenta boas reviravoltas e foi o ponto alto da experiência.",História
+136,A variedade de inimigos é pequena.,Conteúdo
+137,"Durante o matchmaking, a fila demora demais principalmente à noite.",Servidor
+138,"As mecânicas principais, parece pesado e impreciso quando o jogador domina os sistemas.",Jogabilidade
+139,"O desenvolvimento dos personagens, tem personagens memoráveis e merece ser discutida.",História
+140,"Por esse valor, a campanha deveria ser mais longa.",Preço
+141,"No meu PC, a placa de vídeo fica em 100% parece faltar otimização.",Performance
+142,A câmera atrapalha bastante durante combates em lugares fechados.,Jogabilidade
+143,"A movimentação, oferece muitas possibilidades e torna o jogo muito divertido.",Jogabilidade
+144,"O enredo principal, consegue prender a atenção do começo ao fim.",História
+145,"A câmera, parece pesado e impreciso principalmente com controle.",Jogabilidade
+146,"Durante as batalhas, o desempenho piora progressivamente mesmo usando as configurações no mínimo.",Performance
+147,"Os diálogos, é emocionante e bem escrita do começo ao fim.",História
+148,"O final, tem personagens memoráveis com ótimos momentos emocionais.",História
+149,"Depois da atualização, o FPS cai muito enquanto outros jogos rodam normalmente.",Performance
+150,As armas têm comportamentos diferentes e interessantes.,Jogabilidade
+151,"Quando há muitos personagens na tela, o jogo apresenta muito stuttering seria importante melhorar a otimização.",Performance
+152,O sistema de esquiva responde bem e deixa as lutas dinâmicas.,Jogabilidade
+153,"As microtransações, deveria custar menos quando comparado a outros títulos.",Preço
+154,"Os controles, é fluido e responsivo durante toda a campanha.",Jogabilidade
+155,"No modo competitivo, há perda de pacotes em servidores da América do Sul.",Servidor
+156,"A variedade de inimigos, precisa de mais atividades e poderia ser expandida.",Conteúdo
+157,"Nos servidores online, as partidas são encerradas inesperadamente desde a última manutenção.",Servidor
+158,"A variedade de inimigos, recebe novidades com frequência principalmente para quem joga sozinho.",Conteúdo
+159,"Na conexão com o servidor, não consigo encontrar partidas desde a última manutenção.",Servidor
+160,"No modo competitivo, sou desconectado com frequência principalmente à noite.",Servidor
+161,"Na missão principal, o jogo fecha sozinho precisa de uma correção urgente.",Bug
+162,A narrativa ambiental é excelente.,História
+163,"Nos servidores online, há perda de pacotes e a desenvolvedora precisa melhorar a infraestrutura.",Servidor
+164,"Os diálogos, tem decisões que realmente importam mas poderia ser mais profunda.",História
+165,"O sistema de habilidades, parece pesado e impreciso mas exige alguns ajustes.",Jogabilidade
+166,"Ao tentar jogar com amigos, a fila demora demais principalmente à noite.",Servidor
+167,"Toda vez que abro o inventário, os inimigos ficam presos na parede o que impede continuar jogando.",Bug
+168,"No meu PC, o carregamento demora vários minutos mesmo usando as configurações no mínimo.",Performance
+169,"No modo competitivo, as partidas são encerradas inesperadamente em servidores da América do Sul.",Servidor
+170,"A movimentação, é fácil de aprender e difícil de dominar quando o jogador domina os sistemas.",Jogabilidade
+171,"Ao carregar meu save, meu personagem atravessa o cenário precisa de uma correção urgente.",Bug
+172,"Ao tentar jogar com amigos, não consigo encontrar partidas e a desenvolvedora precisa melhorar a infraestrutura.",Servidor
+173,"Por ser um lançamento, deveria custar menos considerando as horas de diversão.",Preço
+174,"O enredo principal, parece apressado com ótimos momentos emocionais.",História
+175,"O desenvolvimento dos personagens, tem decisões que realmente importam mas poderia ser mais profunda.",História
+176,"Depois da última atualização, a tela fica preta precisa de uma correção urgente.",Bug
+177,"O combate, parece pesado e impreciso mas exige alguns ajustes.",Jogabilidade
+178,"Nas áreas abertas, a temperatura do computador sobe demais enquanto outros jogos rodam normalmente.",Performance
+179,"Durante as batalhas, o carregamento demora vários minutos enquanto outros jogos rodam normalmente.",Performance
+180,"As atualizações, é pequena demais e poderia ser expandida.",Conteúdo
+181,"A campanha, tem bastante variedade principalmente para quem joga sozinho.",Conteúdo
+182,"O final, é confusa e mal explicada mas poderia ser mais profunda.",História
+183,"As missões secundárias, recebe novidades com frequência o que aumenta bastante a longevidade.",Conteúdo
+184,"Os controles, se torna repetitivo rapidamente principalmente com controle.",Jogabilidade
+185,"A edição completa, parecem abusivas e eu recomendaria esperar uma promoção.",Preço
+186,"As missões secundárias, tem bastante variedade principalmente para quem joga sozinho.",Conteúdo
+187,O endgame se resume a repetir as mesmas três missões.,Conteúdo
+188,"Em resolução alta, o jogo usa memória demais principalmente em cidades grandes.",Performance
+189,"O sistema de habilidades, funciona muito bem mas exige alguns ajustes.",Jogabilidade
+190,"O final, não aproveita bem o universo e merece ser discutida.",História
+191,"A movimentação, precisa de mais variedade mas exige alguns ajustes.",Jogabilidade
+192,"O desenvolvimento dos personagens, não aproveita bem o universo e merece ser discutida.",História
+193,A interface sumiu depois que troquei de resolução.,Bug
+194,"Mesmo com um computador forte, a placa de vídeo fica em 100% e isso prejudica a experiência.",Performance
+195,"Após alguns minutos jogando, o jogo usa memória demais mesmo usando as configurações no mínimo.",Performance
+196,"O sistema de habilidades, se torna repetitivo rapidamente em comparação com jogos semelhantes.",Jogabilidade
+197,"A campanha, é confusa e mal explicada apesar de alguns problemas.",História
+198,"Mesmo com um computador forte, há travamentos constantes mesmo usando as configurações no mínimo.",Performance
+199,"A narrativa, é confusa e mal explicada com ótimos momentos emocionais.",História
+200,"Na conexão com o servidor, a latência fica muito alta principalmente à noite.",Servidor
+201,"As atualizações, tem bastante variedade principalmente para quem joga sozinho.",Conteúdo
+202,"Mesmo com um computador forte, há travamentos constantes principalmente em cidades grandes.",Performance
+203,"Nos servidores online, o matchmaking é desequilibrado em servidores da América do Sul.",Servidor
+204,"Após alguns minutos jogando, o jogo usa memória demais enquanto outros jogos rodam normalmente.",Performance
+205,"Durante a campanha, as conquistas não são desbloqueadas e perdi bastante progresso.",Bug
+206,"Na missão principal, o áudio para de funcionar mesmo depois de verificar os arquivos.",Bug
+207,"A narrativa, é previsível e pouco criativa e merece ser discutida.",História
+208,"A campanha, tem decisões que realmente importam e foi o ponto alto da experiência.",História
+209,"O sistema de habilidades, tem comandos confusos e torna o jogo muito divertido.",Jogabilidade
+210,"A progressão, oferece muitas possibilidades em comparação com jogos semelhantes.",Jogabilidade
+211,"A câmera, precisa de mais variedade quando o jogador domina os sistemas.",Jogabilidade
+212,"Após alguns minutos jogando, o jogo apresenta muito stuttering mesmo usando as configurações no mínimo.",Performance
+213,"Nos horários de pico, há perda de pacotes desde a última manutenção.",Servidor
+214,"Depois de terminar a história, não há muito o que fazer.",Conteúdo
+215,"A edição completa, tem um preço justo considerando as horas de diversão.",Preço
+216,"As microtransações, o custo-benefício é excelente principalmente no Brasil.",Preço
+217,"No modo competitivo, o ping varia bastante e isso torna o online frustrante.",Servidor
+218,"As microtransações, parecem abusivas principalmente no Brasil.",Preço
+219,"A construção do universo, perde força na metade com ótimos momentos emocionais.",História
+220,"O desenvolvimento dos personagens, consegue prender a atenção com ótimos momentos emocionais.",História
+221,"Na conexão com o servidor, não consigo criar um grupo desde a última manutenção.",Servidor
+222,"Em resolução alta, a placa de vídeo fica em 100% seria importante melhorar a otimização.",Performance
+223,Não existem servidores próximos e o ping fica sempre alto.,Servidor
+224,"O combate, parece pesado e impreciso em comparação com jogos semelhantes.",Jogabilidade
+225,"Os controles, precisa de mais variedade em comparação com jogos semelhantes.",Jogabilidade
+226,O jogo online sofre com perda de pacotes.,Servidor
+227,A campanha termina rápido e quase não há atividades extras.,Conteúdo
+228,"No preço atual, divide conteúdo que deveria estar no jogo base principalmente no Brasil.",Preço
+229,"Na conexão com o servidor, a latência fica muito alta em servidores da América do Sul.",Servidor
+230,"A câmera, se torna repetitivo rapidamente em comparação com jogos semelhantes.",Jogabilidade
+231,"No preço atual, deveria custar menos principalmente no Brasil.",Preço
+232,"Na conexão com o servidor, o matchmaking é desequilibrado e isso torna o online frustrante.",Servidor
+233,"Pelo valor cobrado, divide conteúdo que deveria estar no jogo base quando comparado a outros títulos.",Preço
+234,Vale a compra apenas quando estiver pela metade do preço.,Preço
+235,"A história do jogo, apresenta boas reviravoltas apesar de alguns problemas.",História
+236,"Na missão principal, os inimigos ficam presos na parede mesmo depois de verificar os arquivos.",Bug
+237,"Depois da última atualização, as conquistas não são desbloqueadas o que impede continuar jogando.",Bug
+238,"Pelo valor cobrado, compensa apenas com desconto quando comparado a outros títulos.",Preço
+239,"A dificuldade, funciona muito bem em comparação com jogos semelhantes.",Jogabilidade
+240,"As microtransações, vale cada centavo quando comparado a outros títulos.",Preço
+241,O consumo de CPU é alto e o uso de GPU é baixo.,Performance
+242,Os personagens têm bons arcos e evoluem ao longo da campanha.,História
+243,"Considerando o conteúdo disponível, compensa apenas com desconto para o que oferece.",Preço
+244,As filas de login estão enormes.,Servidor
+245,"Pelo valor cobrado, compensa apenas com desconto considerando as horas de diversão.",Preço
+246,"As missões secundárias, superou minhas expectativas sem depender de conteúdo pago.",Conteúdo
+247,"Quando há muitos personagens na tela, a placa de vídeo fica em 100% e isso prejudica a experiência.",Performance
+248,"As atualizações, superou minhas expectativas e poderia ser expandida.",Conteúdo
+249,"As missões secundárias, é bem distribuído e poderia ser expandida.",Conteúdo
+250,"O conteúdo após terminar a história, parece incompleto mesmo após várias horas.",Conteúdo
+251,"Ao tentar jogar com amigos, há perda de pacotes em servidores da América do Sul.",Servidor
+252,"Os controles, não tem bom equilíbrio quando o jogador domina os sistemas.",Jogabilidade
+253,As atualizações gratuitas adicionaram bastante conteúdo.,Conteúdo
+254,"Considerando o conteúdo disponível, oferece pouco conteúdo na minha opinião.",Preço
+255,"O final, tem decisões que realmente importam do começo ao fim.",História
+256,"A campanha, superou minhas expectativas sem depender de conteúdo pago.",Conteúdo
+257,"A história do jogo, é confusa e mal explicada e foi o ponto alto da experiência.",História
+258,"A movimentação, é fácil de aprender e difícil de dominar principalmente com controle.",Jogabilidade
+259,Os controles no teclado poderiam ser melhor configurados.,Jogabilidade
+260,O jogo não mantém 60 FPS nem nas configurações baixas.,Performance
+261,"A campanha começa bem, mas termina de forma apressada.",História
+262,"O sistema de habilidades, não tem bom equilíbrio em comparação com jogos semelhantes.",Jogabilidade
+263,"Nos horários de pico, a latência fica muito alta principalmente à noite.",Servidor
+264,"O pacote de DLCs, vale cada centavo quando comparado a outros títulos.",Preço
+265,"A construção do universo, tem personagens memoráveis e merece ser discutida.",História
+266,"Os modos disponíveis, é bem distribuído o que aumenta bastante a longevidade.",Conteúdo
+267,"Nas áreas abertas, o jogo usa memória demais principalmente em cidades grandes.",Performance
+268,"Em partidas ranqueadas, não consigo encontrar partidas desde a última manutenção.",Servidor
+269,"A história do jogo, consegue prender a atenção e merece ser discutida.",História
+270,"Existem muitos mapas, modos e desafios diferentes.",Conteúdo
+271,O personagem ficou preso no mapa e não havia como sair.,Bug
+272,"As atualizações, recebe novidades com frequência sem depender de conteúdo pago.",Conteúdo
+273,"Após alguns minutos jogando, há travamentos constantes seria importante melhorar a otimização.",Performance
+274,"Em resolução alta, a placa de vídeo fica em 100% e isso prejudica a experiência.",Performance
+275,"A edição completa, oferece pouco conteúdo considerando as horas de diversão.",Preço
+276,"A dificuldade, oferece muitas possibilidades mas exige alguns ajustes.",Jogabilidade
+277,"O enredo principal, perde força na metade apesar de alguns problemas.",História
+278,"Depois da última atualização, o jogo fecha sozinho e preciso reiniciar tudo.",Bug
+279,"Na missão principal, o jogo fecha sozinho mesmo depois de verificar os arquivos.",Bug
+280,Encontrei um bug que bloqueia a missão final.,Bug
+281,O roteiro depende demais de clichês.,História
+282,"A narrativa, tem personagens memoráveis e foi o ponto alto da experiência.",História
+283,"No modo competitivo, o serviço fica indisponível e isso torna o online frustrante.",Servidor
+284,"Na conexão com o servidor, a fila demora demais desde a última manutenção.",Servidor
+285,"O combate, recompensa diferentes estilos de jogo durante toda a campanha.",Jogabilidade
+286,"Mesmo com um computador forte, há travamentos constantes e isso prejudica a experiência.",Performance
+287,"Quando entro em uma partida, o jogo fecha sozinho o que impede continuar jogando.",Bug
+288,"A edição completa, não justifica a compra para o que oferece.",Preço
+289,"Em partidas ranqueadas, o ping varia bastante principalmente à noite.",Servidor
+290,"Na conexão com o servidor, há perda de pacotes em servidores da América do Sul.",Servidor
+291,"Os diálogos, é previsível e pouco criativa e merece ser discutida.",História
+292,"No modo cooperativo, meu personagem atravessa o cenário o que impede continuar jogando.",Bug
+293,"O conteúdo após terminar a história, recebe novidades com frequência principalmente para quem joga sozinho.",Conteúdo
+294,"A progressão, precisa de mais variedade quando o jogador domina os sistemas.",Jogabilidade
+295,"O pacote de DLCs, parecem abusivas e eu recomendaria esperar uma promoção.",Preço
+296,"As microtransações, parecem abusivas quando comparado a outros títulos.",Preço
+297,"Nos servidores online, a latência fica muito alta mesmo com internet estável.",Servidor
+298,"Ao carregar meu save, a missão não avança precisa de uma correção urgente.",Bug
+299,Comprei em promoção e achei um ótimo custo-benefício.,Preço
+300,"A variedade de inimigos, parece incompleto sem depender de conteúdo pago.",Conteúdo
+301,"Mesmo com um computador forte, o desempenho piora progressivamente seria importante melhorar a otimização.",Performance
+302,"O sistema de habilidades, recompensa diferentes estilos de jogo mas exige alguns ajustes.",Jogabilidade
+303,"O conteúdo após terminar a história, parece incompleto principalmente para quem joga sozinho.",Conteúdo
+304,"As mecânicas principais, é fluido e responsivo e torna o jogo muito divertido.",Jogabilidade
+305,"O vilão é interessante, mas aparece pouco.",História
+306,"Mesmo com um computador forte, o desempenho piora progressivamente e isso prejudica a experiência.",Performance
+307,"Por ser um lançamento, divide conteúdo que deveria estar no jogo base principalmente no Brasil.",Preço
+308,"O combate corpo a corpo é simples, mas satisfatório.",Jogabilidade
+309,A otimização está muito ruim para o visual que o jogo entrega.,Performance
+310,"Quando entro em uma partida, a tela fica preta e preciso reiniciar tudo.",Bug
+311,"Na missão principal, as conquistas não são desbloqueadas e perdi bastante progresso.",Bug
+312,"Mesmo em promoção, deveria custar menos para o que oferece.",Preço
+313,"A progressão, funciona muito bem em comparação com jogos semelhantes.",Jogabilidade
+314,"A variedade de inimigos, oferece muitas horas de diversão e poderia ser expandida.",Conteúdo
+315,"Durante a campanha, os itens desaparecem do inventário o que impede continuar jogando.",Bug
+316,"O conteúdo de fim de jogo, oferece muitas horas de diversão e poderia ser expandida.",Conteúdo
+317,"O sistema de habilidades, tem comandos confusos principalmente com controle.",Jogabilidade
+318,"Considerando o conteúdo disponível, o custo-benefício é excelente na minha opinião.",Preço
+319,"Pelo valor cobrado, não justifica a compra na minha opinião.",Preço
+320,"O final, apresenta boas reviravoltas do começo ao fim.",História
+321,O sistema coloca jogadores de regiões muito distantes na mesma sala.,Servidor
+322,"A história do jogo, é previsível e pouco criativa e foi o ponto alto da experiência.",História
+323,"Após alguns minutos jogando, a placa de vídeo fica em 100% enquanto outros jogos rodam normalmente.",Performance
+324,"A história do jogo, é confusa e mal explicada apesar de alguns problemas.",História
+325,"A construção do universo, é confusa e mal explicada e foi o ponto alto da experiência.",História
+326,"Ao carregar meu save, os inimigos ficam presos na parede isso acontece com frequência.",Bug
+327,"Após alguns minutos jogando, há travamentos constantes mesmo usando as configurações no mínimo.",Performance
+328,A conexão cai sempre que a partida está terminando.,Servidor
+329,"Desde o patch mais recente, a missão não avança e perdi bastante progresso.",Bug
+330,"O enredo principal, consegue prender a atenção apesar de alguns problemas.",História
+331,"No modo cooperativo, a missão não avança precisa de uma correção urgente.",Bug
+332,"As missões secundárias, tem bastante variedade sem depender de conteúdo pago.",Conteúdo
+333,"Nos horários de pico, as partidas são encerradas inesperadamente e a desenvolvedora precisa melhorar a infraestrutura.",Servidor
+334,"O combate, funciona muito bem e torna o jogo muito divertido.",Jogabilidade
+335,O jogo base é caro e ainda vende personagens separadamente.,Preço
+336,"A variedade de inimigos, superou minhas expectativas principalmente para quem joga sozinho.",Conteúdo
+337,"Os controles, se torna repetitivo rapidamente durante toda a campanha.",Jogabilidade
+338,"A progressão, se torna repetitivo rapidamente durante toda a campanha.",Jogabilidade
+339,"As mecânicas principais, tem comandos confusos e torna o jogo muito divertido.",Jogabilidade
+340,"Por ser um lançamento, o custo-benefício é excelente na minha opinião.",Preço
+341,"As atualizações, oferece muitas horas de diversão principalmente para quem joga sozinho.",Conteúdo
+342,"As microtransações, oferece pouco conteúdo na minha opinião.",Preço
+343,"O conteúdo de fim de jogo, oferece muitas horas de diversão principalmente para quem joga sozinho.",Conteúdo
+344,"As atualizações, oferece muitas horas de diversão sem depender de conteúdo pago.",Conteúdo
+345,"Ao tentar jogar com amigos, há perda de pacotes e a desenvolvedora precisa melhorar a infraestrutura.",Servidor
+346,"Mesmo em promoção, parecem abusivas para o que oferece.",Preço
+347,"A progressão, funciona muito bem mas exige alguns ajustes.",Jogabilidade
+348,"O enredo principal, é confusa e mal explicada mas poderia ser mais profunda.",História
+349,O jogo duplicou meus itens e depois apagou o inventário.,Bug
+350,"O combate, funciona muito bem quando o jogador domina os sistemas.",Jogabilidade
+351,"A dificuldade, é fácil de aprender e difícil de dominar mas exige alguns ajustes.",Jogabilidade
+352,"Desde o lançamento, o serviço fica indisponível em servidores da América do Sul.",Servidor
+353,"Considerando o conteúdo disponível, divide conteúdo que deveria estar no jogo base para o que oferece.",Preço
+354,"Nas áreas abertas, o carregamento demora vários minutos enquanto outros jogos rodam normalmente.",Performance
+355,"Quando entro em uma partida, os itens desaparecem do inventário e preciso reiniciar tudo.",Bug
+356,A física do jogo quebra quando uso determinado veículo.,Bug
+357,"Quando entro em uma partida, meu personagem atravessa o cenário e perdi bastante progresso.",Bug
+358,"Durante as batalhas, há travamentos constantes parece faltar otimização.",Performance
+359,"A progressão, precisa de mais variedade principalmente com controle.",Jogabilidade
+360,"Na missão principal, o jogo congela completamente precisa de uma correção urgente.",Bug
+361,"Considerando o conteúdo disponível, parecem abusivas para o que oferece.",Preço
+362,Há quedas de desempenho sempre que chove no mapa.,Performance
+363,"Nos horários de pico, a latência fica muito alta e isso torna o online frustrante.",Servidor
+364,"Quando entro em uma partida, o save é corrompido e preciso reiniciar tudo.",Bug
+365,"Nos horários de pico, o ping varia bastante e isso torna o online frustrante.",Servidor
+366,"Considerando o conteúdo disponível, vale cada centavo para o que oferece.",Preço
+367,"A edição completa, o jogo é caro demais principalmente no Brasil.",Preço
+368,"Depois da última atualização, os inimigos ficam presos na parede mesmo depois de verificar os arquivos.",Bug
+369,"Em partidas ranqueadas, o ping varia bastante e isso torna o online frustrante.",Servidor
+370,"Em resolução alta, o desempenho piora progressivamente seria importante melhorar a otimização.",Performance
+371,"No preço atual, deveria custar menos na minha opinião.",Preço
+372,"O final, é confusa e mal explicada e merece ser discutida.",História
+373,"Na conexão com o servidor, o ping varia bastante e isso torna o online frustrante.",Servidor
+374,"O conteúdo de fim de jogo, tem bastante variedade sem depender de conteúdo pago.",Conteúdo
+375,"A história do jogo, perde força na metade do começo ao fim.",História
+376,"Ao tentar jogar com amigos, o matchmaking é desequilibrado e isso torna o online frustrante.",Servidor
+377,"O conteúdo após terminar a história, oferece muitas horas de diversão mesmo após várias horas.",Conteúdo
+378,"Na conexão com o servidor, a latência fica muito alta e isso torna o online frustrante.",Servidor
+379,"A edição completa, parecem abusivas considerando as horas de diversão.",Preço
+380,"Toda vez que abro o inventário, meu personagem atravessa o cenário o que impede continuar jogando.",Bug
+381,"A campanha, precisa de mais atividades sem depender de conteúdo pago.",Conteúdo
+382,"Quando entro em uma partida, meu personagem atravessa o cenário o que impede continuar jogando.",Bug
+383,"Os diálogos, não aproveita bem o universo com ótimos momentos emocionais.",História
+384,"A dificuldade, tem comandos confusos principalmente com controle.",Jogabilidade
+385,"Os modos disponíveis, superou minhas expectativas e poderia ser expandida.",Conteúdo
+386,"A dificuldade, recompensa diferentes estilos de jogo mas exige alguns ajustes.",Jogabilidade
+387,O mundo tem muita história escondida em documentos e diálogos.,História
+388,"Toda vez que abro o inventário, os inimigos ficam presos na parede e preciso reiniciar tudo.",Bug
+389,"Quando entro em uma partida, as conquistas não são desbloqueadas precisa de uma correção urgente.",Bug
+390,"Nos horários de pico, o matchmaking é desequilibrado mesmo com internet estável.",Servidor
+391,"Os controles, precisa de mais variedade mas exige alguns ajustes.",Jogabilidade
+392,"As microtransações, parecem abusivas para o que oferece.",Preço
+393,"Desde o patch mais recente, os itens desaparecem do inventário o que impede continuar jogando.",Bug
+394,"Em partidas ranqueadas, há perda de pacotes e a desenvolvedora precisa melhorar a infraestrutura.",Servidor
+395,"O enredo principal, tem decisões que realmente importam do começo ao fim.",História
+396,"No preço atual, não justifica a compra na minha opinião.",Preço
+397,A inteligência artificial dos inimigos deixa as lutas fáceis.,Jogabilidade
+398,"As atualizações, precisa de mais atividades o que aumenta bastante a longevidade.",Conteúdo
+399,"Por ser um lançamento, o custo-benefício é excelente considerando as horas de diversão.",Preço
+400,"Nos horários de pico, há perda de pacotes e a desenvolvedora precisa melhorar a infraestrutura.",Servidor
+401,"Considerando o conteúdo disponível, compensa apenas com desconto e eu recomendaria esperar uma promoção.",Preço
+402,"Desde o lançamento, não consigo criar um grupo principalmente à noite.",Servidor
+403,"O desenvolvimento dos personagens, tem decisões que realmente importam e foi o ponto alto da experiência.",História
+404,"A história do jogo, apresenta boas reviravoltas do começo ao fim.",História
+405,"O desenvolvimento dos personagens, tem personagens memoráveis com ótimos momentos emocionais.",História
+406,É difícil jogar com amigos por causa de erros no grupo.,Servidor
+407,"Mesmo com um computador forte, o desempenho piora progressivamente enquanto outros jogos rodam normalmente.",Performance
+408,"A quantidade de mapas, é bem distribuído e poderia ser expandida.",Conteúdo
+409,"Em resolução alta, a temperatura do computador sobe demais enquanto outros jogos rodam normalmente.",Performance
+410,"Na conexão com o servidor, o serviço fica indisponível principalmente à noite.",Servidor
+411,"As mecânicas principais, é fluido e responsivo quando o jogador domina os sistemas.",Jogabilidade
+412,"A campanha, apresenta boas reviravoltas e foi o ponto alto da experiência.",História
+413,"Os modos disponíveis, é bem distribuído para um jogo desse porte.",Conteúdo
+414,"Desde o patch mais recente, os itens desaparecem do inventário mesmo depois de verificar os arquivos.",Bug
+415,"A dificuldade, se torna repetitivo rapidamente principalmente com controle.",Jogabilidade
+416,"Depois da atualização, a temperatura do computador sobe demais parece faltar otimização.",Performance
+417,"Nas áreas abertas, o desempenho piora progressivamente seria importante melhorar a otimização.",Performance
+418,"Mesmo em promoção, tem um preço justo na minha opinião.",Preço
+419,"Nos servidores online, a fila demora demais desde a última manutenção.",Servidor
+420,"Mesmo com um computador forte, ocorrem microtravamentos e isso prejudica a experiência.",Performance

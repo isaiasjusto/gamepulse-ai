@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+resultados_gamepulse/
+.venv/
+venv/
+.env
